@@ -1,5 +1,3 @@
-# Alpaca Service Install Script (Linux)
-
 This page documents how to install, update, and manage the AlpacaHTTP systemd service using `install_alpaca_service.sh`.
 
 ## Prereqs
