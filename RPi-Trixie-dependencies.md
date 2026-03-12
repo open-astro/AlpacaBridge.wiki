@@ -1,4 +1,4 @@
-## ## One-liner to install all dependencies:
+One-liner to install all dependencies:
 
 ```bash
 
