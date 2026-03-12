@@ -1,7 +1,6 @@
 One-liner to install all dependencies:
 
 ```bash
-
 sudo apt update && sudo apt install -y \
   build-essential \
   cmake \
@@ -13,4 +12,9 @@ sudo apt update && sudo apt install -y \
   libboost-system-dev \
   nlohmann-json3-dev \
   catch2
+```
+One that is completed please run the following
 
+```bash
+sudo apt update && sudo apt full-upgrade && sudo reboot
+```
