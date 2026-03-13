@@ -12,7 +12,7 @@ over HTTP.
 
 AlpacaBridge is designed to run on:
 
-- **Linux** (Debian 13 Trixie primary target)
+- **Debian 13 Trixie** (primary target)
 - **macOS**
 - **Windows**
 
