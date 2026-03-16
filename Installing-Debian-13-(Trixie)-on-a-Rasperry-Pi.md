@@ -52,7 +52,7 @@ sudo apt update && sudo apt install -y \
 ### Make sure the system is up to date
 
 ```bash
-sudo apt update && sudo apt full-upgrade && sudo reboot
+sudo apt update && sudo apt full-upgrade -y && sudo reboot
 ```
 
 ### Note: rpi-update is required to ensure ZWO EAF/EFW hardware compatibility. Without it, devices besides ZWO may or may not be recognized.
