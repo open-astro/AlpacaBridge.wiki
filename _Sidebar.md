@@ -2,4 +2,5 @@
 
 - [Home](https://github.com/open-astro/AlpacaBridge/wiki)
 - [Install Trixie 13 Rasperry Pi](https://github.com/open-astro/AlpacaBridge/wiki/Install-Trixie-13-Rasperry-Pi)
+- [Installing Debian 13 (Trixie) on a NUC](https://github.com/open-astro/AlpacaBridge/wiki/Installing-Debian-13-(Trixie)-on-a-NUC)
 - [Install](https://github.com/open-astro/AlpacaBridge/wiki/Alpaca-Service-Install-Script-(Linux))
