@@ -1,8 +1,38 @@
 ## Overview
 This guide covers installing the required dependencies and updating the kernel on a Raspberry Pi running Debian Trixie. A Raspberry Pi 4 or 5 is recommended — an RPi 3B+ will work but is not recommended due to its lack of USB 3.0, which will significantly impact camera performance and overall system responsiveness.
 
+## Flashing the SD Card
 
-### Dependencies used for AlpacaBridge
+Download the Raspberry Pi Imager for your OS from the official site:
+[https://www.raspberrypi.com/software/](https://www.raspberrypi.com/software/)
+
+Available for Windows, macOS, and Linux.
+
+### Steps
+
+1. Insert your SD card into your computer
+2. Open Raspberry Pi Imager
+3. Click **Choose Device** and select your Raspberry Pi model
+4. Click **Choose OS** and select **Raspberry Pi OS (64-bit)** — choose either the Desktop or Lite (headless) version
+5. Click **Choose Storage** and select your SD card
+6. Click **Next** — you will be prompted to apply OS customisation settings
+7. It is recommended to configure the following before flashing:
+   - Hostname
+   - Username and password
+   - Wi-Fi credentials (if not using ethernet)
+   - Enable SSH under the **Services** tab for remote access
+8. Click **Save**, then **Yes** to apply settings
+9. Click **Write** and wait for the process to complete
+10. Once verified, remove the SD card and insert it into your Raspberry Pi
+
+### Remote Access
+
+Two remote access options are available:
+
+- **SSH** — Enabled during the flashing process via the Imager settings. Recommended for headless setups and works on a local network without internet access. Connect using an SSH client such as Terminal (macOS/Linux) or [PuTTY](https://www.putty.org/) on Windows
+- **Raspberry Pi Connect** — A newer option from Raspberry Pi that allows remote access via a browser without needing to be on the same local network. Requires an active internet connection on both the Pi and the connecting device. See [https://connect.raspberrypi.com](https://connect.raspberrypi.com) for setup instructions
+
+## Dependencies used for AlpacaBridge
 
 ```bash
 sudo apt update && sudo apt install -y \
