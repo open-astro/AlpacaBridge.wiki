@@ -50,6 +50,7 @@ sudo apt update && sudo apt install -y \
 ```
 
 ### Make sure the system is up to date
+NOTE: If you are using RPi Connect it may disconnect you during the middle of the update, just simply reconnect
 
 ```bash
 sudo apt update && sudo apt full-upgrade -y && sudo reboot
