@@ -72,7 +72,7 @@ Once the reboot is completed check your kernel version
 ```bash
 uname -r
 ```
-You should be on at least 6.12.75-v8-16+. If not please run the ```sudo rpi-update``` again
+You should be on 6.12.75-v8-16+ or higher. If not please run the ```sudo rpi-update``` again
 
 ## Troubleshooting
 If you run into problems, check ```dmesg``` for power-related errors. The Raspberry Pi 5 requires 5V/5A — while it will run on the 5V/3A output from mounts like iOptron or ZWO, it will be underpowered and can not sustain all the USB Ports.
