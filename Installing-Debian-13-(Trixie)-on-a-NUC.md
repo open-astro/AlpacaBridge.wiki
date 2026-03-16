@@ -26,7 +26,8 @@ For a NUC, download the **64-bit PC netinst or live ISO**.
 5. Follow the on screen prompts:
    - Select your language, location, and keyboard layout
    - Set your hostname
-   - Set your root password and create a user account
+   - ****DO NOT set a root password**** - If you set a root password your user account will need to be added later
+   - Setup your user account
    - Partition your disk — if unsure, select **Guided - use entire disk**
    - Select your software — a minimal install is recommended for a headless setup
 6. Once installation is complete the NUC will reboot
