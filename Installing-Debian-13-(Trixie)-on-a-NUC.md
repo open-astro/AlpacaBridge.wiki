@@ -24,20 +24,43 @@ For a NUC, download the **64-bit PC netinst or live ISO**.
 3. Select your USB drive from the boot menu
 4. Select **Graphical Install** from the Debian boot menu
 5. Follow the on screen prompts:
-   - Select your language, location, and keyboard layout
+   - Select your language, location, and keyboard layout, and network
    - Set your hostname
    - ****DO NOT set a root password**** - If you set a root password your user account will need to be added later
    - Setup your user account
-   - Partition your disk — if unsure, select **Guided - use entire disk**
-   - Select your software — a minimal install is recommended for a headless setup
+   - Configure the clock
+   - Partition your disk — if unsure, select **Guided - use entire disk** and choose your disk
+   - Partion disk to use **All files in one partition** and choose **Finish partitioning and write changes to disk**
+   - Choose yes to write changes to disk
+   - Package manger choose your region
+   - Software selection - If you want headless uncheck Debian desktop enviornment and GNOME 
+   - Software selection - Also checkmark SSH Server so you can SSH to device
 6. Once installation is complete the NUC will reboot
 7. Remove the USB drive when prompted and allow the system to boot into Debian 13
 
 ### Remote Access
 
-- **SSH** — Install and enable SSH after first boot:
-```bash
-  sudo apt install openssh-server
-  sudo systemctl enable ssh --now
-```
   Connect using Terminal (macOS/Linux) or [PuTTY](https://www.putty.org/) on Windows
+
+## Dependencies used for AlpacaBridge
+
+```bash
+sudo apt update && sudo apt install -y \
+  build-essential \
+  cmake \
+  pkg-config \
+  git \
+  libusb-1.0-0-dev \
+  libudev-dev \
+  fxload \
+  libboost-system-dev \
+  nlohmann-json3-dev \
+  catch2 \
+  libcurl4-openssl-dev
+```
+
+### Make sure the system is up to date
+
+```bash
+sudo apt update && sudo apt full-upgrade -y && sudo reboot
+```
