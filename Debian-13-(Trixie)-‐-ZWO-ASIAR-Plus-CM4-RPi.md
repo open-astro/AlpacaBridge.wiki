@@ -67,7 +67,7 @@ sudo reboot now
 Once the reboot is completed check your kernel version
 
 ## USB Fix
-By default the ZWO ASIAIR used to need a kernel fix specially if you are running and older version of Debian like Bookworm. However with Trixie the kernel works fine as long as you are on version 6.12.75 or higher. However we just need to install the ZWO Fimrward driver for their custom `xhci-pci-renesas` board. These steps will walk you though it.
+By default, the ZWO ASIAIR used to require a kernel fix, especially if you were running an older version of Debian like Bookworm. However, with Trixie, the kernel works fine as long as you are on version 6.12.75 or higher. Now we just need to install the ZWO Firmware driver for their custom xhci-pci-renesas board. These steps will walk you through it.
 
 1. Reconnect with the SSH or Raspberry Pi Connect
 2. Download the Renesas Firmware using the following commands
