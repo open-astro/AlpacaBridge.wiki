@@ -6,6 +6,23 @@ This page documents how to install, update, and manage the AlpacaHTTP systemd se
 - Repo checked out at `/Users/joey/Documents/GitHub/AlpacaBridge` (or adjust paths accordingly).
 - Build dependencies for AlpacaCore/AlpacaHTTP installed.
 
+## Dependencies used for AlpacaBridge
+
+```bash
+sudo apt update && sudo apt install -y \
+  build-essential \
+  cmake \
+  pkg-config \
+  git \
+  libusb-1.0-0-dev \
+  libudev-dev \
+  fxload \
+  libboost-system-dev \
+  nlohmann-json3-dev \
+  catch2 \
+  libcurl4-openssl-dev
+```
+
 ## Script Usage
 
 ```bash
