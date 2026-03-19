@@ -42,23 +42,6 @@ For a NUC, download the **64-bit PC netinst or live ISO**.
 
   Connect using Terminal (macOS/Linux) or [PuTTY](https://www.putty.org/) on Windows
 
-## Dependencies used for AlpacaBridge
-
-```bash
-sudo apt update && sudo apt install -y \
-  build-essential \
-  cmake \
-  pkg-config \
-  git \
-  libusb-1.0-0-dev \
-  libudev-dev \
-  fxload \
-  libboost-system-dev \
-  nlohmann-json3-dev \
-  catch2 \
-  libcurl4-openssl-dev
-```
-
 ### Make sure the system is up to date
 
 ```bash
