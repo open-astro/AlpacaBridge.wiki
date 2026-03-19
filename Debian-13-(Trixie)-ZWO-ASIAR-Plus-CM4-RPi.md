@@ -104,3 +104,4 @@ You should see a line similar to:
 [   11.997391] usb 2-1: new high-speed USB device number 2 using xhci-pci-renesas
 [ 1219.561568] usb 2-4: new full-speed USB device number 3 using xhci-pci-renesas
 ```
+
