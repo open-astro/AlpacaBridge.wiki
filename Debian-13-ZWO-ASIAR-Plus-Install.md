@@ -15,7 +15,7 @@ Download the Raspberry Pi Imager for your OS from the [official site](https://ww
 Before proceeding, watch the following video to back up your ASIAIR Plus in case you want to use it with ZWO software in the future:
 [Backup ASIAIR Plus](https://www.youtube.com/watch?v=gkMBu-fbLjI&list=PLwYr7yqY13MNph2mmXNKIPmb50osX7Fmo&index=2)
 
-1. Insert the USB cable from the ASIAIR
+1. Insert the USB cable from the ASIAIR turn on the devices and run ``sudo rpi-boot``
 2. Open Raspberry Pi Imager
 3. Click **Choose Device** and select your Raspberry Pi model
 4. Click **Choose OS** and select **Raspberry Pi OS (64-bit)** — choose either the Desktop or Lite (headless) version
