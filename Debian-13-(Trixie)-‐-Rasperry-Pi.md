@@ -32,23 +32,6 @@ Two remote access options are available:
 - **SSH** — Enabled during the flashing process via the Imager settings. Recommended for headless setups and works on a local network without internet access. Connect using an SSH client such as Terminal (macOS/Linux) or [PuTTY](https://www.putty.org/) on Windows
 - **Raspberry Pi Connect** — A newer option from Raspberry Pi that allows remote access via a browser without needing to be on the same local network. Requires an active internet connection on both the Pi and the connecting device. See [https://connect.raspberrypi.com](https://connect.raspberrypi.com) for setup instructions
 
-## Dependencies used for AlpacaBridge
-
-```bash
-sudo apt update && sudo apt install -y \
-  build-essential \
-  cmake \
-  pkg-config \
-  git \
-  libusb-1.0-0-dev \
-  libudev-dev \
-  fxload \
-  libboost-system-dev \
-  nlohmann-json3-dev \
-  catch2 \
-  libcurl4-openssl-dev
-```
-
 ### Make sure the system is up to date
 - NOTE #1: If you are using RPi Connect it may disconnect you during the middle of the update, just simply reconnect.
 - NOTE #2: If asked to for the master refences choose Y
