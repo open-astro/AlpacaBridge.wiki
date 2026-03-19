@@ -1,4 +1,4 @@
-## Installing Debian 13 (Trixie) on a Rasperry Pi and first gen ZWO ASIAIR which was an RPi 3 Model B+
+## Installing Debian 13 (Trixie) on a Rasperry Pi
 This guide covers installing the OS and the required dependencies and updating the kernel on a Raspberry Pi running Debian Trixie. A Raspberry Pi 4 or 5 is recommended — an RPi 3B+ will work but is not recommended due to its lack of USB 3.0, which will significantly impact camera performance and overall system responsiveness.
 
 ## Flashing the SD Card
