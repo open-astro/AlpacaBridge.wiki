@@ -40,25 +40,6 @@ Two remote access options are available:
 sudo apt update && sudo apt full-upgrade -y && sudo reboot
 ```
 
-### Note: kernel 6.12.75-v8-16+ is required to ensure ZWO EAF/EFW hardware compatibility. Without it, devices besides ZWO may or may not be recognized. Please check the kernel version.
-
-```bash
-uname -r
-```
-You should be on 6.12.75-v8-16+ or higher. If not please run the ```sudo rpi-update```
-
-```bash
-sudo rpi-update
-```
-Once the update is complete run one more reboot
-
-```bash
-sudo reboot now
-```
-
-### After Reboot
-Once the reboot is completed check your kernel version
-
 ## Troubleshooting
 If you run into problems, check ```dmesg``` for power-related errors. The Raspberry Pi 5 requires 5V/5A — while it will run on the 5V/3A output from mounts like iOptron or ZWO, it will be underpowered and can not sustain all the USB Ports.
 
