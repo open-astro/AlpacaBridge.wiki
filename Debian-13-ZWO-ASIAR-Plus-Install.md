@@ -6,95 +6,82 @@ This guide covers installing the OS, required dependencies, and updating the ker
 
 ---
 
-## Flashing the SD Card
+## Prerequisites
 
-Download the Raspberry Pi Imager for your OS from the [official site](https://www.raspberrypi.com/software/) (available for Windows, macOS, and Linux).
+All commands in this guide must be run from a Linux machine. **Ubuntu 22.04 LTS or newer is recommended** — it's widely supported, beginner-friendly, and works well with the tools used here. Any modern Ubuntu or Debian-based distro will work.
 
-### Steps
+If you don't have a Linux machine available, you can run Ubuntu in a virtual machine using [VirtualBox](https://www.virtualbox.org/) (free) on Windows or macOS.
+
+---
+
+### Flashing the ASIAIR Plus
+
+Download the [Raspberry Pi Imager](https://www.raspberrypi.com/software/) for your operating system.
 
 Before proceeding, watch the following video to back up your ASIAIR Plus in case you want to use it with ZWO software in the future:
 [Backup ASIAIR Plus](https://www.youtube.com/watch?v=gkMBu-fbLjI&list=PLwYr7yqY13MNph2mmXNKIPmb50osX7Fmo&index=2)
 
-1. Insert the USB cable from the ASIAIR turn on the devices and run ``sudo rpi-boot``
-2. Open Raspberry Pi Imager
-3. Click **Choose Device** and select your Raspberry Pi model
-4. Click **Choose OS** and select **Raspberry Pi OS (64-bit)** — choose either the Desktop or Lite (headless) version
-5. Click **Choose Storage** and select your SD card
-6. Click **Next** — you will be prompted to apply OS customisation settings
-7. It is recommended to configure the following before flashing:
+### Steps
+
+1. Install [RPIBOOT](https://github.com/raspberrypi/usbboot) on your Ubuntu machine
+2. Connect the StellaVita to your Ubuntu machine via USB and run `sudo rpi-boot`
+3. Open Raspberry Pi Imager
+4. Click **Choose Device** and select your Raspberry Pi model
+5. Click **Choose OS** and select **Raspberry Pi OS (64-bit)** — Desktop or Lite depending on your preference
+6. Click **Choose Storage** and select your SD card
+7. Click **Next** and apply OS customisation settings. Configure the following before flashing:
    - Hostname
    - Username and password
    - Wi-Fi credentials (if not using Ethernet)
-   - Enable SSH under the **Services** tab for remote access
-8. Click **Save**, then **Yes** to apply settings
+   - SSH (under the **Services** tab)
+8. Click **Save**, then **Yes**
 9. Click **Write** and wait for the process to complete
-10. Once verified, remove the SD card and insert it into your Raspberry Pi
+10. Once verified, remove the SD card and insert it into your device
 
 ### Remote Access
 
-Two remote access options are available:
+Two options are available for remote access:
 
-- **SSH** — Enabled during the flashing process via the Imager settings. Recommended for headless setups; works on a local network without internet access. Connect using an SSH client such as Terminal (macOS/Linux) or [PuTTY](https://www.putty.org/) (Windows).
-- **Raspberry Pi Connect** — Allows remote access via a browser without needing to be on the same local network. Requires an active internet connection on both devices. See [connect.raspberrypi.com](https://connect.raspberrypi.com) for setup instructions.
+- **SSH** — Configured during flashing. Works on a local network without internet access. Connect using Terminal (macOS/Linux) or [PuTTY](https://www.putty.org/) (Windows).
+- **Raspberry Pi Connect** — Browser-based remote access that works without being on the same local network. Requires an active internet connection on both devices. See [connect.raspberrypi.com](https://connect.raspberrypi.com) for setup.
 
 ### Keep the System Up to Date
 
-> **Note 1:** If you are using RPi Connect, it may disconnect during the update — simply reconnect when it completes.
+> **Note 1:** RPi Connect may disconnect during the update — reconnect once it completes.
 > **Note 2:** If prompted about master references, choose `Y`.
+
 ```bash
 sudo apt update && sudo apt full-upgrade -y && sudo reboot
 ```
 ---
 
----
-
-## Kernel Update
-
-> **Note:** Kernel 6.12.75 or higher is required for ZWO EAF/EFW hardware compatibility. Without it, ZWO devices may not be recognized.
-
-Check your current kernel version:
-```bash
-uname -r
-```
-
-As of this writing, a fresh Trixie install should already be on 6.12.75. If you are on 6.12.75 or higher you can skip to the next section. If for some reason you are on an older kernel, run:
-```bash
-sudo rpi-update
-```
-
-Then reboot:
-```bash
-sudo reboot now
-```
-
-After rebooting, verify the kernel version again before continuing.
-
----
----
-
 ## USB Fix
 
-By default, the ZWO ASIAIR used to require a kernel fix, especially if you were running an older version of Debian like Bookworm. However, with Trixie, the kernel works fine as long as you are on version 6.12.75 or higher. Now we just need to install the ZWO Firmware driver for their custom `xhci-pci-renesas` board. These steps will walk you through it.
+On Trixie with kernel 6.12.75 or higher, no kernel patch is needed. You only need to install the Renesas firmware for their custom `xhci-pci-renesas` USB controller.
 
 1. Reconnect via SSH or Raspberry Pi Connect
-2. Download the Renesas firmware directly to the kernel firmware search path:
+2. Download the Renesas firmware to the kernel firmware search path:
+
 ```bash
 sudo wget -O /lib/firmware/renesas_usb_fw.mem \
   https://raw.githubusercontent.com/open-astro/uPD72020x/master/UPDATE.mem
 ```
 
-3. Update the initramfs so the firmware is available at boot, then reboot:
+3. Rebuild the initramfs and reboot:
+
 ```bash
 sudo update-initramfs -u
 sudo reboot
 ```
 
 4. After rebooting, confirm the firmware loaded successfully:
+
 ```bash
 dmesg | grep -i renesas
 ```
 
 You should see output similar to:
+
 ```
 [   11.737016] xhci-pci-renesas 0000:01:00.0: xHCI Host Controller
 [   11.737053] xhci-pci-renesas 0000:01:00.0: new USB bus registered, assigned bus number 2
@@ -105,8 +92,6 @@ You should see output similar to:
 [   11.997391] usb 2-1: new high-speed USB device number 2 using xhci-pci-renesas
 [ 1219.561568] usb 2-4: new full-speed USB device number 3 using xhci-pci-renesas
 ```
-
----
 
 ---
 
