@@ -12,7 +12,7 @@ If you don't have a Linux machine available, you can run Ubuntu in a virtual mac
 
 Download the [Raspberry Pi Imager](https://www.raspberrypi.com/software/) for your operating system.
 
-Before proceeding, watch the video below to back up your StellaVita in case you want to restore it to its original software later. The video covers the ASIAIR Plus RPi, but the process is identical — the only difference is that the StellaVita does not require external power to boot, just a USB to USB-C cable.
+Before proceeding, watch the video below to back up your StellaVita in case you want to restore it to its original software later. The video covers the ASIAIR Plus RPi, but the process is identical — the only difference is that the StellaVita does not require external power to boot, just a USB to USB-C cable and a paperclip to short the pins out like the image shows below.
 
 [Backup ToupTek StellaVita](https://www.youtube.com/watch?v=gkMBu-fbLjI&list=PLwYr7yqY13MNph2mmXNKIPmb50osX7Fmo&index=2)
 
