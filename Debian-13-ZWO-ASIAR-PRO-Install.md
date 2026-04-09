@@ -1,11 +1,5 @@
 ## Installing Debian 13 (Trixie) on a ZWO ASIAIR PRO RPi
 
-This guide covers installing the OS, required dependencies, and updating the kernel on a ZWO ASIAIR Plus CM4. This is the first-gen ZWO ASIAIR Plus, before ZWO moved to Rockchip.
-
-> ⚠️ **NOTE: THESE INSTRUCTIONS WILL NOT WORK ON ZWO ROCKCHIP DEVICES**
-
----
-
 ## Flashing the SD Card
 
 Download the Raspberry Pi Imager for your OS from the [official site](https://www.raspberrypi.com/software/) (available for Windows, macOS, and Linux).
