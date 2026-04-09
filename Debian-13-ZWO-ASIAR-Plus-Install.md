@@ -24,7 +24,7 @@ Before proceeding, watch the following video to back up your ASIAIR Plus in case
 ### Steps
 
 1. Install [RPIBOOT](https://github.com/raspberrypi/usbboot) on your Ubuntu machine
-2. Connect the StellaVita to your Ubuntu machine via USB and run `sudo rpi-boot`
+2. Connect the ASIAR Plus to your Ubuntu machine via USB and run `sudo rpi-boot`
 3. Open Raspberry Pi Imager
 4. Click **Choose Device** and select your Raspberry Pi model
 5. Click **Choose OS** and select **Raspberry Pi OS (64-bit)** — Desktop or Lite depending on your preference
