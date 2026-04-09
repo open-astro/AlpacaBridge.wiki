@@ -80,14 +80,13 @@ dmesg | grep -i renesas
 You should see output similar to:
 
 ```
-[   11.737016] xhci-pci-renesas 0000:01:00.0: xHCI Host Controller
-[   11.737053] xhci-pci-renesas 0000:01:00.0: new USB bus registered, assigned bus number 2
-[   11.745989] xhci-pci-renesas 0000:01:00.0: hcc params 0x014051cf hci version 0x100 quirks 0x0000000100000010
-[   11.746483] xhci-pci-renesas 0000:01:00.0: xHCI Host Controller
-[   11.746500] xhci-pci-renesas 0000:01:00.0: new USB bus registered, assigned bus number 3
-[   11.746514] xhci-pci-renesas 0000:01:00.0: Host supports USB 3.0 SuperSpeed
-[   11.997391] usb 2-1: new high-speed USB device number 2 using xhci-pci-renesas
-[ 1219.561568] usb 2-4: new full-speed USB device number 3 using xhci-pci-renesas
+[   13.080435] xhci-pci-renesas 0000:01:00.0: xHCI Host Controller
+[   13.106127] xhci-pci-renesas 0000:01:00.0: new USB bus registered, assigned bus number 2
+[   13.114103] xhci-pci-renesas 0000:01:00.0: hcc params 0x014051cf hci version 0x100 quirks 0x0000000100000010
+[   13.160968] xhci-pci-renesas 0000:01:00.0: xHCI Host Controller
+[   13.160996] xhci-pci-renesas 0000:01:00.0: new USB bus registered, assigned bus number 3
+[   13.161266] xhci-pci-renesas 0000:01:00.0: Host supports USB 3.0 SuperSpeed
+[   13.409942] usb 2-1: new high-speed USB device number 2 using xhci-pci-renesas
 ```
 
 ---
