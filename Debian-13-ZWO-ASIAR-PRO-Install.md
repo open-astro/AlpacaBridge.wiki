@@ -46,29 +46,6 @@ sudo apt update && sudo apt full-upgrade -y && sudo reboot
 ```
 ---
 
-## Kernel Update
-
-> **Note:** Kernel 6.12.75 or higher is required for ZWO EAF/EFW hardware compatibility. Without it, ZWO devices may not be recognized.
-
-Check your current kernel version:
-```bash
-uname -r
-```
-
-As of this writing, a fresh Trixie install should already be on 6.12.75. If you are on 6.12.75 or higher you can skip to the next section. If for some reason you are on an older kernel, run:
-```bash
-sudo rpi-update
-```
-
-Then reboot:
-```bash
-sudo reboot now
-```
-
-After rebooting, verify the kernel version again before continuing.
-
----
-
 ## Boot Config Update
 
 We need to add a few lines to `/boot/firmware/config.txt` to enable the 12V GPIO output for the ASIAIR's power pins.
