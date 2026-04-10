@@ -103,18 +103,11 @@ Scroll to the `[all]` section at the bottom and add the following lines beneath 
 
 ```
 # Enable 12V GPIO output
-gpio=18,10,17,4=op,dh,pu
+gpio=18,10,17,4,9,11=op,dh,pu
 ```
 You can remove any power ports that you don’t want. 18=port1, 10=port2, 17=port3, and 4=port4 under the [all] line at the bottom of the config.txt.
 
-
-If the `[all]` section doesn't exist, add it:
-
-```
-[all]
-# Enable 12V GPIO output
-gpio=18,10,17,4=op,dh,pu
-```
+**NOTE: GPIO 9 and 11 are used to power the Cypress USB hub**
 
 Save and exit with `Ctrl+X`, `Y`, `Enter`, then reboot:
 
