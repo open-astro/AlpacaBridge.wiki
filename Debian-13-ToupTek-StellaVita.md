@@ -71,24 +71,6 @@ sudo update-initramfs -u
 sudo reboot
 ```
 
-4. After rebooting, confirm the firmware loaded successfully:
-
-```bash
-dmesg | grep -i renesas
-```
-
-You should see output similar to:
-
-```
-[   13.080435] xhci-pci-renesas 0000:01:00.0: xHCI Host Controller
-[   13.106127] xhci-pci-renesas 0000:01:00.0: new USB bus registered, assigned bus number 2
-[   13.114103] xhci-pci-renesas 0000:01:00.0: hcc params 0x014051cf hci version 0x100 quirks 0x0000000100000010
-[   13.160968] xhci-pci-renesas 0000:01:00.0: xHCI Host Controller
-[   13.160996] xhci-pci-renesas 0000:01:00.0: new USB bus registered, assigned bus number 3
-[   13.161266] xhci-pci-renesas 0000:01:00.0: Host supports USB 3.0 SuperSpeed
-[   13.409942] usb 2-1: new high-speed USB device number 2 using xhci-pci-renesas
-```
-
 ---
 
 ## Boot Config Update
@@ -113,4 +95,24 @@ Save and exit with `Ctrl+X`, `Y`, `Enter`, then reboot:
 
 ```bash
 sudo reboot now
+```
+
+After rebooting, confirm the firmware loaded successfully:
+
+```bash
+dmesg | grep -i renesas
+```
+
+You should see output similar to:
+
+```
+[    6.312693] xhci-pci-renesas 0000:01:00.0: xHCI Host Controller
+[    6.312728] xhci-pci-renesas 0000:01:00.0: new USB bus registered, assigned bus number 2
+[    6.320647] xhci-pci-renesas 0000:01:00.0: hcc params 0x014051cf hci version 0x100 quirks 0x0000000100000010
+[    6.322072] xhci-pci-renesas 0000:01:00.0: xHCI Host Controller
+[    6.322102] xhci-pci-renesas 0000:01:00.0: new USB bus registered, assigned bus number 3
+[    6.322118] xhci-pci-renesas 0000:01:00.0: Host supports USB 3.0 SuperSpeed
+[    6.591883] usb 2-1: new high-speed USB device number 2 using xhci-pci-renesas
+[   48.371803] usb 2-3: new high-speed USB device number 3 using xhci-pci-renesas
+[   50.424513] usb 3-3: new SuperSpeed USB device number 2 using xhci-pci-renesas
 ```
