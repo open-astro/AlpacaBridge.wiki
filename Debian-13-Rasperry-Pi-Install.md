@@ -52,3 +52,8 @@ If you run into problems, check ```dmesg``` for power-related errors. The Raspbe
 [ 6838.766662] usb usb1-port2: over-current change #29
 ```
 
+### Install AlpacaBridge
+
+The following link will take you to the APT repository to install AlpacaBridge
+
+[https://apt.openastro.net/](https://apt.openastro.net/)
