@@ -123,3 +123,9 @@ Then reboot for the changes to take effect:
 ```bash
 sudo reboot now
 ```
+
+### Install AlpacaBridge
+
+The following link will take you to the APT repository to install AlpacaBridge
+
+[https://apt.openastro.net/](https://apt.openastro.net/)
