@@ -116,3 +116,9 @@ You should see output similar to:
 [   48.371803] usb 2-3: new high-speed USB device number 3 using xhci-pci-renesas
 [   50.424513] usb 3-3: new SuperSpeed USB device number 2 using xhci-pci-renesas
 ```
+
+### Install AlpacaBridge
+
+The following link will take you to the APT repository to install AlpacaBridge
+
+[https://apt.openastro.net/](https://apt.openastro.net/)
