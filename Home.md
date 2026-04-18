@@ -13,19 +13,4 @@ over HTTP.
 AlpacaBridge is designed to run on:
 
 - **Debian 13 Trixie** (primary target)
-
-## Getting Started
-
-- Install and build: `AlpacaCore/docs/getting-started/installation.md`
-- Build troubleshooting: `AlpacaCore/docs/building/troubleshooting.md`
-- Driver list: `AlpacaCore/SUPPORTED-DRIVERS.md`
-
-## Developer Resources
-
-- AlpacaCore architecture: `AlpacaCore/docs/development/architecture.md`
-- Driver development guide: `AlpacaCore/docs/development/driver-development.md`
-- Testing guide: `AlpacaCore/docs/development/testing.md`
-
-## AlpacaHTTP Docs
-
-- AlpacaHTTP overview: `AlpacaHTTP/README.md`
+- **Supported Hardware** Rasbperry Pi 3B+, 4, 5 and NUC
