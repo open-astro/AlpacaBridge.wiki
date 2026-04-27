@@ -11,7 +11,7 @@ What's covered:
 * First boot and SSH access
 * How to restore stock firmware if you change your mind
 
-[![Video Title](https://img.youtube.com/vi/xtFwemIHrkA/0.jpg)](https://www.youtube.com/watch?v=VIDEO_ID)
+[![Video Title](https://img.youtube.com/vi/xtFwemIHrkA/0.jpg)](https://www.youtube.com/watch?v=xtFwemIHrkA)
 
 
 
