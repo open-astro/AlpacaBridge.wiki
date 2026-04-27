@@ -14,7 +14,7 @@ Download the [Raspberry Pi Imager](https://www.raspberrypi.com/software/) for yo
 
 Before proceeding, watch the video below to back up your StellaVita in case you want to restore it to its original software later. The video covers the ASIAIR Plus RPi, but the process is identical — the only difference is that the StellaVita does not require external power to boot, just a USB to USB-C cable and a paperclip to short the pins out like the image shows below.
 
-[VIDEO: Backup ToupTek StellaVita](https://www.youtube.com/watch?v=nVAS45OTltA&t=265s)
+[![Backup ToupTek StellaVita](https://img.youtube.com/vi/nVAS45OTltA/0.jpg)](https://www.youtube.com/watch?v=nVAS45OTltA&t=265s)
 
 <img width="500" height="433" alt="image" src="https://github.com/user-attachments/assets/de035a79-7781-48b7-9d2b-e7f67dc5d166" />
 
