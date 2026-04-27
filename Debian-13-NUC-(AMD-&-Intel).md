@@ -1,4 +1,4 @@
-## Installing Debian 13 (Trixie) on a NUC
+## Installing Debian 13 (Trixie) on a NUC (AMD & Intel)
 
 Download the Debian 13 ISO from the official site:
 [https://www.debian.org/distrib/](https://www.debian.org/distrib/)
