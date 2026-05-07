@@ -1,4 +1,4 @@
-## Installing Debian 13 (Trixie) on a ZWO ASIAIR Plus RPi
+# Installing Debian 13 (Trixie) on a ZWO ASIAIR Plus RPi
 
 This guide covers installing the OS, required dependencies, on a ZWO ASIAIR Plus CM4. This is the first-gen ZWO ASIAIR Plus, before ZWO moved to Rockchip.
 
@@ -124,7 +124,7 @@ Then reboot for the changes to take effect:
 sudo reboot now
 ```
 
-### Install AlpacaBridge
+# Install AlpacaBridge
 
 The following link will take you to the APT repository to install AlpacaBridge
 
