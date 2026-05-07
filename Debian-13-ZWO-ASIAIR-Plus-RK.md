@@ -13,5 +13,50 @@ What's covered:
 
 [![Video Title](https://img.youtube.com/vi/xtFwemIHrkA/0.jpg)](https://www.youtube.com/watch?v=xtFwemIHrkA)
 
+# Fixing the Clock on ASIAIR Plus (Debian/Trixie)
+
+After replacing the OS, the system clock may be incorrect, causing `apt update` to fail with signature verification errors like "Not live until ...". Fix this by setting the correct time and installing an NTP client.
+
+## Step 1: Set the Clock Manually
+
+```bash
+sudo date -s "2026-05-07 12:00:00"
+```
+
+Replace the date/time with the actual current date and time.
+
+## Step 2: Verify apt Works
+
+```bash
+sudo apt update
+```
+
+This should now succeed without signature errors.
+
+## Step 3: Install an NTP Client
+
+Try `systemd-timesyncd` first:
+
+```bash
+sudo apt install systemd-timesyncd -y
+sudo timedatectl set-ntp true
+```
+
+If that's not available, install `chrony` instead:
+
+```bash
+sudo apt install chrony -y
+sudo systemctl enable --now chrony
+```
+
+## Step 4: Verify
+
+```bash
+timedatectl status
+```
+
+You should see **System clock synchronized: yes** after a moment, confirming the clock will stay accurate across reboots.
+
+
 
 
