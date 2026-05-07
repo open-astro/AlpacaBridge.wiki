@@ -1,4 +1,4 @@
-## Installing Debian 13 (Trixie) on a ZWO ASIAIR PRO RPi
+# Installing Debian 13 (Trixie) on a ZWO ASIAIR PRO RPi
 
 ## Flashing the SD Card
 
@@ -69,7 +69,7 @@ Then reboot for the changes to take effect:
 sudo reboot now
 ```
 
-### Install AlpacaBridge
+# Install AlpacaBridge
 
 The following link will take you to the APT repository to install AlpacaBridge
 
