@@ -76,7 +76,7 @@ The following link will take you to the APT repository to install AlpacaBridge
 [https://apt.openastro.net/](https://apt.openastro.net/)
 
 ### Windows PC Install
-Once your Rasbperry is setup install the following apps to image the night sky
+Once your ASIAIR is setup install the following apps to image the night sky  on a Laptop or Desktop
 
 1. [AlpacaBridge Setup](https://www.youtube.com/watch?v=nVAS45OTltA&t=698s)
 2. [NINA](https://nighttime-imaging.eu/)
