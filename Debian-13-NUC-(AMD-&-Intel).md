@@ -1,4 +1,4 @@
-## Installing Debian 13 (Trixie) on a NUC (AMD & Intel)
+# Installing Debian 13 (Trixie) on a NUC (AMD & Intel)
 
 Download the Debian 13 ISO from the official site:
 [https://www.debian.org/distrib/](https://www.debian.org/distrib/)
@@ -48,7 +48,7 @@ For a NUC, download the **64-bit PC netinst or live ISO**.
 sudo apt update && sudo apt full-upgrade -y && sudo reboot
 ```
 
-### Install AlpacaBridge
+# Install AlpacaBridge
 
 The following link will take you to the APT repository to install AlpacaBridge
 
