@@ -1,5 +1,8 @@
 # Installing Debian 13 (Trixie) on a ToupTek StellaVita
 
+<img width="400" alt="touptek" src="https://github.com/user-attachments/assets/ae088708-74b6-4fa5-9591-aebb50fa006a" />
+
+
 ## Prerequisites
 
 All commands in this guide must be run from a Linux machine. **Ubuntu 22.04 LTS or newer is recommended** — it's widely supported, beginner-friendly, and works well with the tools used here. Any modern Ubuntu or Debian-based distro will work.
