@@ -1,6 +1,6 @@
 # Installing Debian 13 (Trixie) on a ZWO ASIAIR Plus RPi
 
-<img width="400" alt="asiairplus" src="https://github.com/user-attachments/assets/7d7db669-230d-4ac6-884d-deaa7a45ba5f" />
+<img width="500" alt="asiairplus" src="https://github.com/user-attachments/assets/7d7db669-230d-4ac6-884d-deaa7a45ba5f" />
 
 
 This guide covers installing the OS, required dependencies, on a ZWO ASIAIR Plus CM4. This is the first-gen ZWO ASIAIR Plus, before ZWO moved to Rockchip.
@@ -139,4 +139,4 @@ Once your ASIAIR is setup install the following apps to image the night sky on a
 1. [AlpacaBridge Setup](https://www.youtube.com/watch?v=nVAS45OTltA&t=698s)
 2. [NINA](https://nighttime-imaging.eu/)
 3. [ASTAP](https://www.hnsky.org/astap.htm)
-4. [PHD2 Alpaca](https://github.com/open-astro/phd2-alpaca/releases/tag/1.2.0)
+4. [PHD2 Alpaca](https://github.com/open-astro/phd2-alpaca/releases)
