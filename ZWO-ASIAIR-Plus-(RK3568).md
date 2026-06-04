@@ -1,5 +1,8 @@
 # Installing Debian 13 (Trixie) on a ASIAIR Plus Rockchip
 
+<img width="400" alt="asiairplus" src="https://github.com/user-attachments/assets/6f537192-c8e5-4fe1-abbf-a41513c8e2d3" />
+
+
 ## Prerequisites
 In this video I walk through OpenAstro Linux: a project that swaps the stock ZWO firmware on the ASIAIR Plus (RK3568) with Debian 13 Trixie, while keeping all the hardware working — USB, WiFi, DC ports, LEDs, and GPIO. You can roll back to stock at any time from your backup.
 What's covered:
