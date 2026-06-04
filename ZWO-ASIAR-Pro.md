@@ -1,5 +1,8 @@
 # Installing Debian 13 (Trixie) on a ZWO ASIAIR PRO RPi
 
+<img width="400" alt="asiairpro" src="https://github.com/user-attachments/assets/f3a71776-3e92-4eaa-bf37-349b74453688" />
+
+
 ## Flashing the SD Card
 
 Download the Raspberry Pi Imager for your OS from the [official site](https://www.raspberrypi.com/software/) (available for Windows, macOS, and Linux).
