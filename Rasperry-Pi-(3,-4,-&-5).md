@@ -65,7 +65,7 @@ The following link will take you to the APT repository to install AlpacaBridge
 ### Windows PC Install
 Once your Rasbperry is setup install the following apps to image the night sky on a Laptop or Desktop
 
-1. [AlpacaBridge Setup](https://www.youtube.com/watch?v=nVAS45OTltA&t=698s)
+1. [AlpacaBridge Setup](https://www.youtube.com/watch?v=nVAS45OTltA&t=1363s)
 2. [NINA](https://nighttime-imaging.eu/)
 3. [ASTAP](https://www.hnsky.org/astap.htm)
 4. [PHD2 Alpaca](https://github.com/open-astro/phd2-alpaca/releases/)
