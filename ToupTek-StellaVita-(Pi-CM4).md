@@ -132,5 +132,5 @@ Once your StellaVita is setup install the following apps to image the night sky 
 1. [AlpacaBridge Setup](https://www.youtube.com/watch?v=nVAS45OTltA&t=698s)
 2. [NINA](https://nighttime-imaging.eu/)
 3. [ASTAP](https://www.hnsky.org/astap.htm)
-4. [PHD2 Alpaca](https://github.com/open-astro/phd2-alpaca/releases/tag/1.2.0)
+4. [PHD2 Alpaca](https://github.com/open-astro/phd2-alpaca/releases/)
 
