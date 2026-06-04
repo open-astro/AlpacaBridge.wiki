@@ -1,6 +1,6 @@
 # Installing Debian 13 (Trixie) on a ToupTek StellaVita
 
-<img width="400" alt="touptek" src="https://github.com/user-attachments/assets/ae088708-74b6-4fa5-9591-aebb50fa006a" />
+<img width="500" alt="touptek" src="https://github.com/user-attachments/assets/ae088708-74b6-4fa5-9591-aebb50fa006a" />
 
 
 ## Prerequisites
@@ -129,7 +129,7 @@ The following link will take you to the APT repository to install AlpacaBridge
 ### Windows PC Install
 Once your StellaVita is setup install the following apps to image the night sky  on a Laptop or Desktop
 
-1. [AlpacaBridge Setup](https://www.youtube.com/watch?v=nVAS45OTltA&t=698s)
+1. [AlpacaBridge Setup](https://www.youtube.com/watch?v=nVAS45OTltA&t=1363s)
 2. [NINA](https://nighttime-imaging.eu/)
 3. [ASTAP](https://www.hnsky.org/astap.htm)
 4. [PHD2 Alpaca](https://github.com/open-astro/phd2-alpaca/releases/)
