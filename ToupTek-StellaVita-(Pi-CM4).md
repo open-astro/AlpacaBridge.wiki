@@ -81,24 +81,11 @@ sudo reboot
 A few lines need to be added to `/boot/firmware/config.txt` to enable the 12V GPIO output for the StellaVita's power pins.
 
 ```bash
-sudo nano /boot/firmware/config.txt
-```
-
-Scroll to the `[all]` section at the bottom and add the following lines beneath it:
-
-```
-# Enable 12V GPIO output
-gpio=18,10,17,4,9,11=op,dh,pu
-```
-You can remove any power ports that you don’t want. 18=port1, 10=port2, 17=port3, and 4=port4 under the [all] line at the bottom of the config.txt.
-
-**NOTE: GPIO 9 and 11 are used to power the Cypress USB hub**
-
-Save and exit with `Ctrl+X`, `Y`, `Enter`, then reboot:
-
-```bash
+sudo grep -q '^gpio=18,10,17,4,9,11=op,dh,pu' /boot/firmware/config.txt \
+  || echo 'gpio=18,10,17,4,9,11=op,dh,pu' | sudo tee -a /boot/firmware/config.txt
 sudo reboot now
 ```
+**NOTE: GPIO 9 and 11 are used to power the Cypress USB hub**
 
 After rebooting, confirm the firmware loaded successfully:
 
