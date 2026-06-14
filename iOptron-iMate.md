@@ -4,7 +4,11 @@
 
 ## Prerequisites
 
-Simply follow the instructions here [iMate Install](https://github.com/open-astro/openastro-imate). Once the iMate is loaded you can install AlpacaBridge listed below.
+Simply follow the instructions here [iMate Install](https://github.com/open-astro/openastro-imate). Once the iMate is loaded run the following command to update the operating system
+
+```bash
+sudo apt update && sudo apt full-upgrade -y && sudo reboot
+```
 
 # Install AlpacaBridge
 
