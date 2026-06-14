@@ -3,9 +3,20 @@
 
 
 ## Prerequisites
+Simply follow the instructions here [iMate Install](https://github.com/open-astro/openastro-imate). 
 
-Simply follow the instructions here [iMate Install](https://github.com/open-astro/openastro-imate). Once the iMate is loaded run the following command to update the operating system
+Once the iMate is loaded, SSH into the device before continuing. Use one of the following SSH clients depending on your operating system:
 
+- **Windows:** [MobaXterm](https://mobaxterm.mobatek.net/) (or PuTTY, or Windows Terminal)
+- **macOS:** Terminal (built-in)
+- **Linux:** Terminal (built-in)
+
+Connect using:
+```bash
+ssh @
+```
+
+Once connected, run the following command to update the operating system:
 ```bash
 sudo apt update && sudo apt full-upgrade -y && sudo reboot
 ```
