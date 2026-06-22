@@ -104,26 +104,8 @@ We need to add a few lines to `/boot/firmware/config.txt` to enable the 12V GPIO
 
 Open the file in a text editor:
 ```bash
-sudo nano /boot/firmware/config.txt
-```
-
-Scroll to the bottom of the file and locate the `[all]` section. Add the following lines underneath it:
-```
-# Enable 12V GPIO output
-gpio=12,13,26,18=op,dh,pu
-```
-
-If the `[all]` section does not exist, add it along with the lines:
-```
-[all]
-# Enable 12V GPIO output
-gpio=12,13,26,18=op,dh,pu
-```
-
-Save and exit by pressing `Ctrl+X`, then `Y`, then `Enter`.
-
-Then reboot for the changes to take effect:
-```bash
+sudo grep -q '^gpio=12,13,26,18=op,dh,pu' /boot/firmware/config.txt \
+  || echo 'gpio=12,13,26,18=op,dh,pu' | sudo tee -a /boot/firmware/config.txt
 sudo reboot now
 ```
 
