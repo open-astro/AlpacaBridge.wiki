@@ -102,7 +102,6 @@ You should see output similar to:
 
 We need to add a few lines to `/boot/firmware/config.txt` to enable the 12V GPIO output for the ASIAIR's power pins.
 
-Open the file in a text editor:
 ```bash
 sudo grep -q '^gpio=12,13,26,18=op,dh,pu' /boot/firmware/config.txt \
   || echo 'gpio=12,13,26,18=op,dh,pu' | sudo tee -a /boot/firmware/config.txt
