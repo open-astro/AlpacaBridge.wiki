@@ -3,7 +3,9 @@
 
 
 ## Prerequisites
-Simply follow the instructions here [iMate Install](https://github.com/open-astro/openastro-imate). 
+Simply follow the instructions here [iMate Install](https://github.com/open-astro/openastro-imate) or click the video below.
+
+[![Watch the video](https://img.youtube.com/vi/_N6AtgnM-LI/0.jpg)](https://www.youtube.com/watch?v=_N6AtgnM-LI&t=280s)
 
 Once the iMate is loaded, SSH into the device before continuing. Use one of the following SSH clients depending on your operating system:
 
