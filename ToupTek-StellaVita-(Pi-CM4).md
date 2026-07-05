@@ -55,6 +55,19 @@ sudo apt update && sudo apt full-upgrade -y && sudo reboot
 ```
 ---
 
+## Boot Config Update
+
+A few lines need to be added to `/boot/firmware/config.txt` to enable the 12V GPIO output for the StellaVita's power pins.
+
+```bash
+sudo grep -q '^gpio=18,10,17,4,9,11=op,dh,pu' /boot/firmware/config.txt \
+  || echo 'gpio=18,10,17,4,9,11=op,dh,pu' | sudo tee -a /boot/firmware/config.txt
+sudo reboot now
+```
+**NOTE: GPIO 9 and 11 are used to power the Cypress USB hub**
+
+---
+
 ## USB Fix
 
 On Trixie with kernel 6.12.75 or higher, no kernel patch is needed. You only need to install the Renesas firmware for their custom `xhci-pci-renesas` USB controller.
@@ -76,35 +89,22 @@ sudo reboot
 
 ---
 
-## Boot Config Update
-
-A few lines need to be added to `/boot/firmware/config.txt` to enable the 12V GPIO output for the StellaVita's power pins.
-
-```bash
-sudo grep -q '^gpio=18,10,17,4,9,11=op,dh,pu' /boot/firmware/config.txt \
-  || echo 'gpio=18,10,17,4,9,11=op,dh,pu' | sudo tee -a /boot/firmware/config.txt
-sudo reboot now
-```
-**NOTE: GPIO 9 and 11 are used to power the Cypress USB hub**
-
 After rebooting, confirm the firmware loaded successfully:
 
 ```bash
 dmesg | grep -i renesas
 ```
 
-You should see output similar to:
+You should see output similar to the following with no devices plugged in:
 
 ```
-[    6.312693] xhci-pci-renesas 0000:01:00.0: xHCI Host Controller
-[    6.312728] xhci-pci-renesas 0000:01:00.0: new USB bus registered, assigned bus number 2
-[    6.320647] xhci-pci-renesas 0000:01:00.0: hcc params 0x014051cf hci version 0x100 quirks 0x0000000100000010
-[    6.322072] xhci-pci-renesas 0000:01:00.0: xHCI Host Controller
-[    6.322102] xhci-pci-renesas 0000:01:00.0: new USB bus registered, assigned bus number 3
-[    6.322118] xhci-pci-renesas 0000:01:00.0: Host supports USB 3.0 SuperSpeed
-[    6.591883] usb 2-1: new high-speed USB device number 2 using xhci-pci-renesas
-[   48.371803] usb 2-3: new high-speed USB device number 3 using xhci-pci-renesas
-[   50.424513] usb 3-3: new SuperSpeed USB device number 2 using xhci-pci-renesas
+[    4.248167] xhci-pci-renesas 0000:01:00.0: xHCI Host Controller
+[    4.248196] xhci-pci-renesas 0000:01:00.0: new USB bus registered, assigned bus number 2
+[    4.259334] xhci-pci-renesas 0000:01:00.0: hcc params 0x014051cf hci version 0x100 quirks 0x0000000100000010
+[    4.260672] xhci-pci-renesas 0000:01:00.0: xHCI Host Controller
+[    4.260701] xhci-pci-renesas 0000:01:00.0: new USB bus registered, assigned bus number 3
+[    4.260719] xhci-pci-renesas 0000:01:00.0: Host supports USB 3.0 SuperSpeed
+[    4.529355] usb 2-1: new high-speed USB device number 2 using xhci-pci-renesas
 ```
 
 # Install AlpacaBridge
