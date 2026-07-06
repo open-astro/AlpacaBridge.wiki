@@ -1,4 +1,4 @@
-# Installing Debian 13 (Trixie) on a Rasperry Pi
+# Installing Debian 13 (Trixie) on a Raspberry Pi
 
 <img width="600" alt="PRi5" src="https://github.com/user-attachments/assets/cd6cbafc-905e-4d45-a32e-69be361f04fc" />
 
