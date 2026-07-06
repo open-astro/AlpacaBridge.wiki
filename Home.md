@@ -13,4 +13,4 @@ over HTTP.
 AlpacaBridge is designed to run on:
 
 - **Debian 13 Trixie** (primary target)
-- **Supported Hardware** Rasbperry Pi 3B+, 4, 5, RochChip and NUC (AMD & Intel)
+- **Supported Hardware** iOptron iMate, Raspberry Pi (3, 4, & 5), ToupTek StellaVita, ZWO ASIAIR Plus (Pi CM4), ZWO ASIAIR Plus (RK3568), ZWO ASIAIR Pro
